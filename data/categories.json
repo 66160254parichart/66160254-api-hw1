@@ -1,0 +1,20 @@
+[
+    {
+        "id": "category-101",
+        "name": "Dystopian",
+        "description": "Novels set in dystopian societies",
+        "createdAt": "2025-01-05T08:00:00.000Z"
+    },
+    {
+        "id": "category-102",
+        "name": "Contemporary Fiction",
+        "description": "Modern fiction works",
+        "createdAt": "2025-01-06T12:45:00.000Z"
+    },
+    {
+        "id": "category-103",
+        "name": "Romance",
+        "description": "Romantic stories with strong characters",
+        "createdAt": "2025-01-07T07:30:00.000Z"
+    }
+]
